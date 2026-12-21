@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Pallavikush75/100_days_of_code/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Pallavikush75/100_days_of_code/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Pallavikush75/100_days_of_code/tree/master/0096-unique-binary-search-trees) |
+| [0168-excel-sheet-column-title](https://github.com/Pallavikush75/100_days_of_code/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/Pallavikush75/100_days_of_code/tree/master/0189-rotate-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Pallavikush75/100_days_of_code/tree/master/1903-largest-odd-number-in-string) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Pallavikush75/100_days_of_code/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/Pallavikush75/100_days_of_code/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/Pallavikush75/100_days_of_code/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Pallavikush75/100_days_of_code/tree/master/0151-reverse-words-in-a-string) |
+| [0168-excel-sheet-column-title](https://github.com/Pallavikush75/100_days_of_code/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/Pallavikush75/100_days_of_code/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Pallavikush75/100_days_of_code/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/Pallavikush75/100_days_of_code/tree/master/0451-sort-characters-by-frequency) |
